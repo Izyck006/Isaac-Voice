@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.3",
+  "description": "Proposed Isaac configuration. Disabled examples are not verified resources. Placeholder expansion is implemented by Isaac, not by the shell.",
+  "roots": [
+    {
+      "id": "desktop",
+      "known_folder": "Desktop",
+      "enabled": false,
+      "owner_selected": false
+    },
+    {
+      "id": "videos",
+      "known_folder": "Videos",
+      "enabled": false,
+      "owner_selected": false
+    }
+  ],
+  "apps": [
+    {
+      "id": "chrome",
+      "display_name": "Google Chrome",
+      "discovery": "windows_app_registration",
+      "executable": null,
+      "enabled": false
+    },
+    {
+      "id": "vscode",
+      "display_name": "Visual Studio Code",
+      "discovery": "owner_picker",
+      "executable": null,
+      "enabled": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "example_folder_three",
+      "kind": "folder",
+      "path_template": "${KNOWN_FOLDER:Desktop}/three",
+      "root_id": "desktop",
+      "enabled": false,
+      "verified_at": null
+    },
+    {
+      "id": "example_episode",
+      "kind": "media",
+      "path_template": "${KNOWN_FOLDER:Videos}/Mentally/Season 1/Mentally.S01E02.mp4",
+      "root_id": "videos",
+      "season": 1,
+      "episode": 2,
+      "enabled": false,
+      "verified_at": null
+    }
+  ],
+  "aliases": [
+    {
+      "text": "folder three",
+      "target_id": "example_folder_three",
+      "scope": "desktop",
+      "confirmed": false,
+      "enabled": false
+    }
+  ],
+  "browser": {
+    "preferred_app_id": "chrome",
+    "default_mode": "normal_chrome",
+    "automation_profile": "isaac_dedicated",
+    "search_url_template": "https://www.google.com/search?q={urlencoded_query}",
+    "allowed_schemes": [
+      "https",
+      "http"
+    ],
+    "example_navigation": "https://house.com",
+    "example_navigation_verified": false
+  },
+  "image_templates": [],
+  "matching": {
+    "fuzzy_auto_execute": false,
+    "suggestion_score_floor": 75,
+    "candidate_score_window": 10,
+    "max_candidates": 3,
+    "numeric_conflict_requires_clarification": true,
+    "pending_selection_ttl_seconds": 30
+  },
+  "reminders": {
+    "timezone": "Africa/Lagos",
+    "check_interval_seconds": 5,
+    "default_snooze_minutes": 10,
+    "overdue_policy": "show_on_next_start_or_resume",
+    "quiet_on_lock": true,
+    "defer_audio_during_dictation": true,
+    "spoken_alerts": true,
+    "read_text_aloud": false,
+    "spoken_alert_phrase": "Konnichiwa Wagwan! It’s time.",
+    "cached_alert_audio_path": null,
+    "wake_computer": false,
+    "recurrence_supported": [
+      "none",
+      "daily",
+      "weekly"
+    ],
+    "dismiss_phrase": "Dismiss",
+    "time_targeted_dismiss_examples": [
+      "Dismiss the 10:30 reminder",
+      "The reminder for 10:30, dismiss"
+    ],
+    "voice_response_window_seconds": 15,
+    "automatic_response_window": "enabled_hands_free_only",
+    "silence_acknowledges": false,
+    "close_card_acknowledges": false,
+    "stop_action": "silence_playback_only",
+    "repeat_unacknowledged_voice_alert": false,
+    "dismiss_cancels_recurrence": false
+  },
+  "notes": {
+    "start_phrase": "Zic take",
+    "hands_free_requires_enabled_local_detector": true,
+    "controls": {
+      "pause": "Zic pause",
+      "resume": "Zic resume",
+      "save": "Zic save",
+      "stop": "Stop",
+      "cancel": "Zic cancel",
+      "literal": "Zic literal",
+      "stop_aliases": [
+        "Zic stop"
+      ]
+    },
+    "control_matching": "standalone_utterance_only",
+    "provider": "elevenlabs",
+    "model_id": "scribe_v2_realtime",
+    "storage": "per_user_app_data_sqlite",
+    "default_title": "Note - local timestamp",
+    "silence_auto_pause_seconds": 30,
+    "max_continuous_seconds": 600,
+    "provisional_checkpoint_seconds": 2,
+    "startup_audio_buffer_seconds": 5,
+    "final_commit_timeout_seconds": 3,
+    "retain_raw_audio": false,
+    "auto_summarize": false,
+    "execute_dictated_commands": false,
+    "export_formats": [
+      "txt",
+      "md"
+    ],
+    "auto_resume_after_restart": false,
+    "reserved_lifecycle_controls": true,
+    "files": {
+      "automatic_save": true,
+      "format": "txt",
+      "encoding": "utf-8",
+      "default_directory": {
+        "known_folder": "Documents",
+        "subdirectory": "Isaac voice"
+      },
+      "custom_directory": null,
+      "create_default_if_missing": true,
+      "filename_pattern": "{local_date}_{local_time}_{note_id_suffix}.txt",
+      "change_applies_to": "new_notes",
+      "existing_notes": "keep_recorded_paths",
+      "active_draft": "keep_bound_destination",
+      "on_failure": "retain_draft_and_show_retry_or_choose_folder",
+      "overwrite_external_changes": false
+    },
+    "save_location_settings": {
+      "section": "Settings > Notes > Save location",
+      "edit_control": "Edit",
+      "picker": "native_windows_directory_dialog",
+      "persist_owner_selection": true,
+      "validate_writable": true,
+      "cancel_changes_setting": false,
+      "open_folder_control": true,
+      "restore_default_control": true
+    }
+  },
+  "lifecycle": {
+    "sleep_phrase": "Isaac sleep",
+    "sleep_action": "windows_sleep",
+    "lock_phrase": "Isaac lock",
+    "lock_action": "windows_lock",
+    "turn_off_phrase": "Isaac turn off",
+    "turn_off_action": "exit_isaac_application",
+    "control_matching": "standalone_live_utterance_only",
+    "fuzzy_execution": false,
+    "checkpoint_note_before_transition": true,
+    "on_checkpoint_failure": "show_error_and_abort_voluntary_sleep_or_quit",
+    "on_resume_note_state": "paused"
+  }
+}

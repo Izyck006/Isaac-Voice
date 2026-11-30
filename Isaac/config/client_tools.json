@@ -1,0 +1,15 @@
+{
+  "name": "local_command",
+  "type": "client",
+  "expects_response": true,
+  "description": "Request a supported local typed command. UI selections and lifecycle operations are excluded from this development bridge.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "text": {"type": "string", "maxLength": 2000},
+      "request_id": {"type": "string", "maxLength": 100}
+    },
+    "required": ["text", "request_id"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,12 @@
+.........................................                                [100%]
+============================== warnings summary ===============================
+tests/test_voice_adapter.py::test_fake_sdk_session_closes_and_reports_real_local_duration
+  C:\Users\T470\Downloads\Isaac Voice\Isaac\.venv\Lib\site-packages\elevenlabs\conversational_ai\conversation.py:1124: DeprecationWarning: websockets.WebSocketClientProtocol is deprecated
+    _ws: Optional[websockets.WebSocketClientProtocol]
+
+tests/test_voice_adapter.py::test_fake_sdk_session_closes_and_reports_real_local_duration
+  C:\Users\T470\Downloads\Isaac Voice\Isaac\.venv\Lib\site-packages\websockets\legacy\__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+    warnings.warn(  # deprecated in 14.0 - 2024-11-09
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+41 passed, 2 warnings in 8.97s

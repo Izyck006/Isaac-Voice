@@ -1,0 +1,56 @@
+# Isaac - proposed runtime dependencies, Python 3.11 x64 / Windows.
+# Planning starter, not a resolved lockfile or a tested Windows installation.
+# Install inside a virtual environment: python -m pip install -r requirements.txt
+# After validation on the target PC, generate a separate exact lockfile.
+
+# Hosted voice conversation and default microphone/speaker interface.
+# Constrain SDK v2 because a major-version migration can change client APIs.
+elevenlabs[pyaudio]>=2.78.0,<3
+
+# Native tray, widgets, draggable indicator, signals and local screen preview.
+# Essentials avoids installing the full Qt WebEngine/add-on distribution.
+PySide6-Essentials>=6.8,<7
+
+# Validated configuration and environment-file support.
+pydantic>=2.9,<3
+pydantic-settings>=2.5,<3
+platformdirs>=4.3,<5
+keyring>=25,<26
+
+# Resource-name ranking, status, filesystem indexing and reversible removal.
+RapidFuzz>=3.9,<4
+psutil>=6,<8
+watchdog>=4,<7
+Send2Trash>=1.8,<2
+
+# Document extraction (text PDFs; OCR is not included).
+python-docx>=1.1,<2
+pypdf>=5,<7
+
+# Windows shell/window automation; no unrestricted model-generated shell.
+pywin32>=306; sys_platform == "win32"
+pywinauto>=0.6.8,<0.7; sys_platform == "win32"
+
+# Controlled browser profile; browser binaries need a separate install.
+playwright>=1.48,<2
+
+# Scoped reference-image matching fallback (not general AI screen vision).
+opencv-python-headless>=4.10,<5
+numpy>=1.26,<3
+
+# Optional feature at runtime: local wake recognition.
+# Needs a separately downloaded small English Vosk model, not included by pip.
+# Native installation/audio/model compatibility must be checked on Windows.
+vosk==0.3.45
+
+# SQLite, pathlib, logging, json, webbrowser and winreg are Python stdlib.
+# pytest/pytest-qt and PyInstaller belong in separate dev/build dependencies.
+# No separate openai package is needed for the baseline hosted agent design.
+
+# IANA timezone data for datetime.zoneinfo on Windows; used by reminders.
+# No separate scheduler package: use SQLite + the existing Qt event loop.
+tzdata
+
+# Voice notes reuse the ElevenLabs SDK realtime STT interface and audio extra.
+# sqlite3, datetime, zoneinfo and pathlib are Python standard-library modules.
+# Do not pip-install them. Confirm realtime STT support before locking SDK.

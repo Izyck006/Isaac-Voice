@@ -1,0 +1,14 @@
+.venv/
+.venv-build/
+.tmp/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+.env
+*.sqlite*
+*.db*
+build/
+dist/
+dist-debug/
+private/
+config/resource_map.json

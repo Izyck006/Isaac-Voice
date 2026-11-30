@@ -1,0 +1,114 @@
+559 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+560 INFO: Python: 3.12.14
+633 INFO: Platform: Windows-11-10.0.22621-SP0
+633 INFO: Python environment: C:\Users\T470\Downloads\Isaac Voice\Isaac\.venv-build
+1217 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac',
+ 'C:\\Users\\T470\\AppData\\Roaming\\uv\\python\\cpython-3.12.14-windows-x86_64-none\\python312.zip',
+ 'C:\\Users\\T470\\AppData\\Roaming\\uv\\python\\cpython-3.12.14-windows-x86_64-none\\DLLs',
+ 'C:\\Users\\T470\\AppData\\Roaming\\uv\\python\\cpython-3.12.14-windows-x86_64-none\\Lib',
+ 'C:\\Users\\T470\\AppData\\Roaming\\uv\\python\\cpython-3.12.14-windows-x86_64-none',
+ 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build',
+ 'C:\\Users\\T470\\Downloads\\Isaac '
+ 'Voice\\Isaac\\.venv-build\\Lib\\site-packages',
+ 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac',
+ 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\src']
+2260 INFO: Appending 'datas' from .spec
+2323 INFO: checking Analysis
+2435 INFO: Building because excludes changed
+2435 INFO: Looking for Python shared library...
+2450 INFO: Using Python shared library: C:\Users\T470\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\python312.dll
+2450 INFO: Running Analysis Analysis-00.toc
+2450 INFO: Target bytecode optimization level: 0
+2450 INFO: Initializing module dependency graph...
+2457 INFO: Initializing module graph hook caches...
+2541 INFO: Analyzing modules for base_library.zip ...
+6086 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+7173 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+7525 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+9192 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+11548 INFO: Caching module dependency graph...
+11646 INFO: Analyzing C:\Users\T470\Downloads\Isaac Voice\Isaac\run.py
+11811 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+11856 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+11918 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+11978 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+12128 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+12330 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12337 INFO: SetuptoolsInfo: initializing cached setuptools info...
+14543 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+14816 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+17830 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+20037 INFO: Processing standard module hook 'hook-docx.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+20475 INFO: Processing standard module hook 'hook-lxml.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+21580 INFO: Processing standard module hook 'hook-lxml.etree.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+22242 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+23164 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+23747 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+24205 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+29718 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+36371 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+43388 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+87740 INFO: Processing standard module hook 'hook-keyring.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+89771 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+89771 INFO: Setuptools: 'jaraco' appears to be a partial setuptools-vendored copy - extending search paths to ['C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\jaraco', 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\setuptools\\_vendor\\jaraco']!
+89780 INFO: Processing pre-safe-import-module hook 'hook-jaraco.context.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+89862 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+89863 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+89873 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+89950 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+90426 INFO: Processing pre-safe-import-module hook 'hook-jaraco.functools.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+90484 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+91289 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+91338 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+92071 INFO: Processing pre-safe-import-module hook 'hook-jaraco.text.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+92079 INFO: Setuptools: 'jaraco.text' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.text'!
+92110 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+92113 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+92913 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+92914 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+93995 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+93995 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+94258 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+94259 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+94302 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+94344 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+94344 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+95052 INFO: Processing standard module hook 'hook-pydantic.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+98802 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+99001 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+118697 INFO: Processing standard module hook 'hook-websockets.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+131132 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+131381 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+131405 INFO: Analyzing hidden import 'keyring.backends.Windows'
+131447 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+133003 INFO: Processing module hooks (post-graph stage)...
+134673 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+135329 INFO: Processing standard module hook 'hook-lxml.isoschematron.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136303 INFO: Processing standard module hook 'hook-lxml.objectify.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136303 INFO: Processing standard module hook 'hook-tzdata.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+137753 INFO: Performing binary vs. data reclassification (780 entries)
+138881 INFO: Looking for ctypes DLLs
+138993 INFO: Analyzing run-time hooks ...
+139102 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+139131 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+139152 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+139175 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+139203 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+139216 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+139251 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks'
+139402 INFO: Creating base_library.zip...
+139446 INFO: Looking for dynamic libraries
+145109 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\shiboken6']
+145110 INFO: Extra DLL search directories (PATH): ['C:\\Users\\T470\\Downloads\\Isaac Voice\\Isaac\\.venv-build\\Lib\\site-packages\\PySide6']
+147296 INFO: Warnings written to C:\Users\T470\Downloads\Isaac Voice\Isaac\build\Isaac\warn-Isaac.txt
+148017 INFO: Graph cross-reference written to C:\Users\T470\Downloads\Isaac Voice\Isaac\build\Isaac\xref-Isaac.html
+148310 INFO: checking PYZ
+148802 INFO: checking PKG
+148821 INFO: Bootloader C:\Users\T470\Downloads\Isaac Voice\Isaac\.venv-build\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+148821 INFO: checking EXE
+149011 INFO: checking COLLECT
+149057 INFO: Removing dir C:\Users\T470\Downloads\Isaac Voice\Isaac\dist\Isaac
+149568 INFO: Building COLLECT COLLECT-00.toc
+154829 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+154874 INFO: Build complete! The results are available in: C:\Users\T470\Downloads\Isaac Voice\Isaac\dist
